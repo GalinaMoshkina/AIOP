@@ -80,6 +80,9 @@ Diff берётся three-dot (`base...head`), а не по последнему
 
 > PR слишком большой для автоматического ревью, review пропущен.
 
+<img width="1164" height="337" alt="image" src="https://github.com/user-attachments/assets/1c46b049-f791-4866-8ab3-72e15c07e001" />
+
+
 ### Промпт и structured output
 
 Главная техническая трудность — номер строки. Модель их не видит и охотно придумывает. Поэтому в `review.js`:
